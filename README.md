@@ -1,274 +1,255 @@
-<!-- ==================== HEADER ==================== -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Fabio%20Banyu%20Cyto&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Data%20Science%20Undergrad%20%7C%20AI%20and%20Machine%20Learning%20Enthusiast&descFontSize=16&descAlignY=55" width="100%" />
-</div>
 
-<!-- ==================== TYPING ANIMATION ==================== -->
-<div align="center">
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence+🤖;Building+with+Deep+Learning+and+Computer+Vision+👁️;Exploring+Audio+Intelligence+and+Speech+Processing+🎵;Turning+AI+Models+into+Practical+Applications+⚡" alt="Typing Animation" />
-</a>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Fabio%20Banyu%20Cyto&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%C2%B7%20Machine%20Learning%20%C2%B7%20Applied%20AI&descSize=17&descAlignY=60" width="100%" alt="Fabio Banyu Cyto" />
 
-<br>
-
-<!-- ==================== SOCIAL LINKS ==================== -->
-<div align="center">
-<a href="https://www.linkedin.com/in/fabio-banyu-cyto-1318782ab/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:fabiocyto74@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://wa.me/6285769715375">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/biyokcb/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=fabiobanyu&label=Profile%20Views&style=for-the-badge" alt="Profile Views" />
-</div>
-
-<br><br>
-
-<!-- ==================== ABOUT ME + GITHUB ANALYTICS ==================== -->
-<table align="center" width="100%" border="0" cellpadding="12" cellspacing="0">
-<tr>
-
-<!-- ==================== ABOUT ME ==================== -->
-<td width="55%" valign="top">
-<h2 align="center">👋 About Me</h2>
-
-<p align="justify">
-I am a <b>Data Science undergraduate</b> at <b>Institut Teknologi Sumatera (ITERA)</b> with a strong focus on <b>Artificial Intelligence, Machine Learning, and Deep Learning</b>, particularly in processing unstructured data across <b>Computer Vision and Audio Intelligence</b>. Driven by a deep curiosity to understand and experiment with neural network architectures, I continuously bridge the gap between model development and practical implementation by integrating intelligent models with modern <b>Web Development and REST APIs</b> to build scalable, end-to-end solutions.
-</p>
-
-<br>
-
-<p><b>🔥 Core Focus Areas:</b></p>
-<ul>
-<li>
-🤖 <b>Computer Vision & Deep Learning</b>
-<i>(PyTorch, CNNs, LSTM)</i>
-</li>
-<li>
-🎵 <b>Audio Intelligence & Speech Processing</b>
-</li>
-<li>
-🌐 <b>Frontend Web Development</b>
-<i>(HTML, CSS, JavaScript, React.js, Tailwind CSS)</i>
-</li>
-<li>
-💻 <b>Machine Learning Application & Deployment</b>
-<i>(Flask, REST API)</i>
-</li>
-</ul>
-</td>
-
-<!-- ==================== GITHUB ANALYTICS ==================== -->
-<td width="45%" valign="top" align="center">
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<br>
-
-<!-- GITHUB STREAK STATS -->
-<img
-src="https://github-readme-streak-stats.herokuapp.com/?user=fabiobanyu&theme=radical&hide_border=true&background=0D1117&ring=FF3B9D&fire=FFD83D&currStreakLabel=FFD83D"
-width="100%"
-alt="GitHub Streak"
-/>
-
-<br><br>
-
-<!-- METRIK TABEL 2x2 -->
-<table width="100%" border="0" cellpadding="4" cellspacing="0">
-<tr align="center">
-<td width="50%">
-<img src="https://img.shields.io/badge/Repos-12-2EA043?style=for-the-badge&logo=gitkraken&logoColor=white&labelColor=0D1117" />
-</td>
-<td width="50%">
-<img src="https://img.shields.io/badge/Stars-8_⭐-FFD83D?style=for-the-badge&logoColor=black&labelColor=0D1117" />
-</td>
-</tr>
-<tr align="center">
-<td width="50%">
-<img src="https://img.shields.io/badge/Followers-24_👥-58A6FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
-</td>
-<td width="50%">
-<img src="https://img.shields.io/badge/Primary-Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0D1117" />
-</td>
-</tr>
-</table>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<!-- ==================== TECH STACK ==================== -->
-<h2 align="center">🛠️ Tech Stack & Arsenal</h2>
-
-<table align="center" width="100%" border="0" cellpadding="12" cellspacing="0">
-<tr>
-<td width="50%" align="center">
-<b>💻 Languages & Web</b>
-<br><br>
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=py,r,js,html,css,react,tailwind&perline=7" />
-</a>
-</td>
-
-<td width="50%" align="center">
-<b>🤖 Machine Learning & AI</b>
-<br><br>
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow&perline=3" />
-</a>
-</td>
-</tr>
-
-<tr>
-<td colspan="2" align="center">
-<b>⚙️ Tools & Deployment</b>
-<br><br>
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=git,vscode,flask,linux,postman&perline=5" />
-</a>
-</td>
-</tr>
-</table>
-
-<br><br>
-
-<!-- ==================== FEATURED PROJECTS ==================== -->
-<h2 align="center">🚀 Featured Data Projects</h2>
-
-<table align="center" width="100%" border="0" cellpadding="12" cellspacing="0">
-<tr>
-
-<!-- ==================== PROJECT 1 ==================== -->
-<td width="50%" valign="top" align="center">
-<h3>🍃 Hoya Leaf Disease Detection</h3>
-
-<p align="justify">
-An end-to-end <b>Machine Learning</b> pipeline utilizing <b>ResNet-50</b> and a <b>MobileNetV3 Guardian Model</b> to classify diseases on Hoya plants. Integrated with a <b>Neo4j Knowledge Graph</b> for treatment recommendations and deployed via <b>Flask</b>.
-</p>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=4FC3F7&center=true&vCenter=true&width=620&lines=Turning+data+into+decisions;Deep+learning+for+vision+%26+audio;Shipping+models+as+real+products" alt="Typing SVG" /></a>
 
 <p>
-<b>Tech:</b><br>
-<code>Python</code> <code>PyTorch</code> <code>ResNet-50</code> <code>MobileNetV3</code> <code>Neo4j</code> <code>Flask</code>
+<a href="https://website-portofolio-fabio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/fabio-banyu-cyto-1318782ab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:fabiocyto74@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.instagram.com/biyokcb/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<img src="https://komarev.com/ghpvc/?username=fabiobanyu&label=views&color=2C5364&style=flat-square" alt="Profile views" />
 </p>
 
-<a href="https://github.com/fabiobanyu/Hoya-Leaf-Disease-Detection">
-<img src="https://img.shields.io/badge/View_Project-150E28?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</td>
-
-<!-- ==================== PROJECT 2 ==================== -->
-<td width="50%" valign="top" align="center">
-<h3>🚂 National Railway Forecasting</h3>
-
-<p align="justify">
-A <b>Time-Series Analysis</b> project built with <b>R</b> to analyze national railway passenger traffic. The project explores historical patterns, seasonal trends, and forecasting to understand potential future demand.
-</p>
-
-<p>
-<b>Tech:</b><br>
-<code>R</code> <code>Time Series</code> <code>Forecasting</code> <code>Data Visualization</code>
-</p>
-
-<a href="https://github.com/fabiobanyu/TUBES-ADW-Forecasting-Penumpang-KA">
-<img src="https://img.shields.io/badge/View_Project-150E28?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</td>
-
-</tr>
-
-<tr>
-
-<!-- ==================== PROJECT 3 ==================== -->
-<td width="50%" valign="top" align="center">
-<h3>🚶♂️ Stochastic Mobility Analysis</h3>
-
-<p align="justify">
-Applied <b>Markov Chain</b> modeling in <b>R</b> to analyze student mobility patterns based on survey data. The analysis explores transition probabilities, short-term movement patterns, and steady-state probabilities.
-</p>
-
-<p>
-<b>Tech:</b><br>
-<code>R</code> <code>Markov Chain</code> <code>Probability</code> <code>Data Analysis</code>
-</p>
-
-<a href="https://github.com/fabiobanyu/TUBES-PemStok-Mobilitas-Mahasiswa">
-<img src="https://img.shields.io/badge/View_Project-150E28?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</td>
-
-<!-- ==================== PROJECT 4 ==================== -->
-<td width="50%" valign="top" align="center">
-<h3>⚖️ Big Data Analysis: Gender Equality (SDG 5)</h3>
-
-<p align="justify">
-A comprehensive <b>Big Data Analytics</b> project exploring indicators and trends for <b>UN Sustainable Development Goal 5</b>. Leveraged data processing, exploratory analysis, and visual storytelling to uncover actionable insights on global gender equality.
-</p>
-
-<p>
-<b>Tech:</b><br>
-<code>Python</code> <code>Big Data</code> <code>Data Visualization</code> <code>Statistical Analysis</code>
-</p>
-
-<a href="https://github.com/fabiobanyu/Big-Data-Analysis-Gender-Equality-SDG5">
-<img src="https://img.shields.io/badge/View_Project-150E28?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</td>
-
-</tr>
-</table>
-
-<br><br>
-
-<!-- ==================== CURRENTLY LEARNING ==================== -->
-<h2 align="center">📚 Currently Learning</h2>
-
-<div align="center">
-<table border="0" cellpadding="10">
-<tr>
-<td align="center">
-🤖<br>
-<b>Deep Learning</b><br>
-<sub>Neural Networks</sub>
-</td>
-<td align="center">
-👁️<br>
-<b>Computer Vision</b><br>
-<sub>Image Intelligence</sub>
-</td>
-<td align="center">
-🎵<br>
-<b>Audio Intelligence</b><br>
-<sub>Speech Processing</sub>
-</td>
-<td align="center">
-🌐<br>
-<b>AI Integration</b><br>
-<sub>Web & APIs</sub>
-</td>
-</tr>
-</table>
 </div>
 
-<br><br>
+---
 
-<!-- ==================== FOOTER ==================== -->
-<div align="center">
-<i>"I'm gonna be the King of Data Science! ⚡"</i>
+### 👋 About me
+
+I'm a **Data Science undergraduate at Institut Teknologi Sumatera (ITERA)** who likes taking a model all the way from notebook to something people can actually use. My work sits where **machine learning, deep learning, and web development** meet: computer vision, speech & audio, statistical modeling, and the APIs and interfaces that put them in front of users.
+
+- 🔬 **Research:** MBKM research internship at **BRIN**, building a multitask deep-learning system for Hoya leaf disease detection
+- 🎓 **Now:** final-year thesis in data science, plus deep learning & MLOps team projects
+- 🧑‍🏫 **Beyond code:** lab teaching assistant · HMSD Adyatama ITERA · chair of LKMM TM IV ITERA 2026
+- 💬 **Ask me about:** PyTorch, computer vision, time series, Monte Carlo simulation, data storytelling
+
+### 🧭 Pick your path
+
+<details>
+<summary><b>💼 I'm a recruiter / hiring manager</b> &nbsp;<sub>(click to open)</sub></summary>
 <br>
-— inspired by Monkey D. Luffy
-<br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+- **Applied ML end-to-end:** [Hoya Leaf Disease Detection](https://github.com/fabiobanyu/Hoya-Leaf-Disease-Detection), a BRIN research project from training to a Flask web app
+- **Software quality:** [Emma Voice Assistant](https://github.com/fabiobanyu/emma-voice-assistant), with 294 automated tests
+- **Competition under pressure:** [DataVers 2026](https://github.com/fabiobanyu/DataVers-Competition-Lightgbm-Model), 4M+ rows with LightGBM
+- 👉 Full story on my [portfolio website](https://website-portofolio-fabio.vercel.app) · reach me on [LinkedIn](https://www.linkedin.com/in/fabio-banyu-cyto-1318782ab/)
+
+</details>
+
+<details>
+<summary><b>🔬 I'm into research & statistics</b></summary>
+<br>
+
+- [Gaji Rp3 Juta, Kapan Bisa Beli Rumah?](https://github.com/fabiobanyu/Gaji-3-juta-bisa-beli-rumah-prediksi): official data + 10,000-path Monte Carlo
+- [Railway Passenger Forecasting](https://github.com/fabiobanyu/Time-Series-Railway-Forecasting-Model) and [Student Mobility Markov Chain](https://github.com/fabiobanyu/Student-Mobility-Markov-Chain-Stochastic) (R)
+- [Bootstrap Statistical Analysis](https://github.com/fabiobanyu/Bootstrap-Statistical-Analysis-Komstat): resampling on Sumatra IPLM 2024 data
+
+</details>
+
+<details>
+<summary><b>👩‍💻 I'm a developer, show me code</b></summary>
+<br>
+
+- [Emma Voice Assistant](https://github.com/fabiobanyu/emma-voice-assistant): Python, offline speech, LLM tool calling
+- [R6 Esports Desk](https://github.com/fabiobanyu/r6-analytics-prototype): data pipeline + standalone HTML dashboard
+- [Portfolio Website](https://github.com/fabiobanyu/Website-Portofolio-Fabio): Astro on Vercel
+
+</details>
+
+<details>
+<summary><b>🎮 I just want to try something</b></summary>
+<br>
+
+<a href="https://fabiobanyu.github.io/Semester-6-IP-Prediction/"><img src="https://img.shields.io/badge/▶_Try_it-GPA_Simulator-2C5364?style=for-the-badge" alt="GPA Simulator" /></a>
+<a href="https://website-portofolio-fabio.vercel.app"><img src="https://img.shields.io/badge/▶_Visit-Portfolio-000000?style=for-the-badge&logo=vercel" alt="Portfolio" /></a>
+
+</details>
+
+---
+
+### 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🎙️ [Emma Voice Assistant](https://github.com/fabiobanyu/emma-voice-assistant)**<br>
+Free, voice-first AI assistant for Windows: offline wake word & voiceprint (Vosk), Gemini as the brain with 65 PC tools, Kokoro TTS voice. Covered by 294 automated tests.<br>
+<sub>`Python` `Vosk` `Gemini API` `Kokoro TTS` `pytest`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**🍃 [Hoya Leaf Disease Detection](https://github.com/fabiobanyu/Hoya-Leaf-Disease-Detection)**<br>
+Research project (BRIN × ITERA): multitask deep learning for disease detection and species identification, explained with Grad-CAM and linked to a Neo4j knowledge graph for treatment advice.<br>
+<sub>`PyTorch` `ResNet-50` `MobileNetV3` `Grad-CAM` `Neo4j` `Flask`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🏠 [Gaji Rp3 Juta, Kapan Bisa Beli Rumah?](https://github.com/fabiobanyu/Gaji-3-juta-bisa-beli-rumah-prediksi)**<br>
+Housing-affordability study for Lampung built on official BPS, Bank Indonesia and SiKumbang data, with a 10,000-path Monte Carlo simulation of savings vs. house prices.<br>
+<sub>`Python` `Monte Carlo` `Financial modeling` `Jupyter`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**🎮 [R6 Esports Desk](https://github.com/fabiobanyu/r6-analytics-prototype)**<br>
+Rainbow Six Siege esports analytics prototype: real match results, a transparent Elo rating with evaluation, automatic local data refresh, and a standalone offline HTML dashboard.<br>
+<sub>`Python` `JavaScript` `Elo rating` `Data provenance`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🚕 [DataVers 2026 · LightGBM](https://github.com/fabiobanyu/DataVers-Competition-Lightgbm-Model)**<br>
+Competition entry (Team Adyatama Fighters): ride-hailing trip classification on 4M+ rows with geospatial feature engineering, memory optimization and model pruning.<br>
+<sub>`LightGBM` `Geospatial features` `pandas`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**⚖️ [Big Data · Gender Equality (SDG 5)](https://github.com/fabiobanyu/Big-Data-Analysis-Gender-Equality-SDG5)**<br>
+End-to-end big-data pipeline using a Medallion architecture on PySpark, then unsupervised learning to cluster countries by gender-development indicators.<br>
+<sub>`PySpark` `Docker` `Medallion architecture` `Clustering`</sub>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📂 More projects</b></summary>
+<br>
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Railway Passenger Forecasting](https://github.com/fabiobanyu/Time-Series-Railway-Forecasting-Model) | Forecasts national railway passenger traffic (2020–2025) | R · Time series |
+| [Student Mobility Markov Chain](https://github.com/fabiobanyu/Student-Mobility-Markov-Chain-Stochastic) | Transition & steady-state analysis of student mobility from survey data | R · Markov chain |
+| [Customer Segmentation (DBSCAN)](https://github.com/fabiobanyu/Customer-Personality-Segmentation-DBSCAN-DAMIN) | Density-based segmentation with tuning and 3D visualization | Python · scikit-learn |
+| [Superstore Profit Classification](https://github.com/fabiobanyu/Superstore-Profit-Classification-AI) | High vs. low profit prediction, comparing classic & boosted models | Python · XGBoost |
+| [Bootstrap Statistical Analysis](https://github.com/fabiobanyu/Bootstrap-Statistical-Analysis-Komstat) | Bootstrap resampling on Sumatra IPLM 2024 data | R · Resampling |
+| [HMSD Recruitment Dashboard](https://github.com/fabiobanyu/Dashboard-Staff-BPH-Recruitment-HMSD-Adyatama-ITERA-2026) | Interactive dashboard of applicant division preferences | Streamlit · Tableau |
+| [Semester 6 GPA Simulator](https://github.com/fabiobanyu/Semester-6-IP-Prediction) | Interactive GPA calculator & simulation | JavaScript |
+| [Portfolio Website](https://github.com/fabiobanyu/Website-Portofolio-Fabio) | Source of my personal portfolio site | Astro · Vercel |
+
+</details>
+
+---
+
+### 🛠️ Tech stack
+
+<table>
+<tr><td><b>Languages</b></td><td>
+<img src="https://skillicons.dev/icons?i=py,r,js,ts,html,css" alt="Languages" />
+</td></tr>
+<tr><td><b>ML / Data</b></td><td>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="ML" />
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
+<img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square" alt="LightGBM" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
+</td></tr>
+<tr><td><b>Web & Apps</b></td><td>
+<img src="https://skillicons.dev/icons?i=react,astro,tailwind,flask" alt="Web" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
+</td></tr>
+<tr><td><b>Tools & Ops</b></td><td>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode,linux" alt="Tools" />
+</td></tr>
+</table>
+
+---
+
+### 🗺️ Skill map
+
+```mermaid
+mindmap
+  root((Fabio))
+    Machine Learning
+      Classification & clustering
+      LightGBM / XGBoost
+      Time series
+    Deep Learning
+      Computer vision
+      Speech & audio
+      Grad-CAM explainability
+    Statistics
+      Monte Carlo
+      Markov chains
+      Bootstrap
+    Engineering
+      Flask & REST APIs
+      Astro / React
+      Docker & PySpark
+```
+
+### 🔄 Recently shipped
+
+<!-- RECENT-REPOS:START -->
+| Repository | About | Language | Last push |
+|---|---|---|---|
+| [capstone-dl-tim-22](https://github.com/fabiobanyu/capstone-dl-tim-22) | — | Python | 2026-12-07 |
+| [Website-Portofolio-Fabio](https://github.com/fabiobanyu/Website-Portofolio-Fabio) | The official source code for my personal portfolio website. Built with Astro, CSS  and... | Astro | 2026-12-05 |
+| [emma-voice-assistant](https://github.com/fabiobanyu/emma-voice-assistant) | Emma: a free, voice-first AI assistant for Windows. Offline wake word & voiceprint (Vos... | Python | 2026-12-05 |
+| [r6-analytics-prototype](https://github.com/fabiobanyu/r6-analytics-prototype) | R6 Esports Desk by Fabio Banyu Cyto — real Ubisoft results, transparent Elo evaluation,... | HTML | 2026-10-31 |
+| [Gaji-3-juta-bisa-beli-rumah-prediksi](https://github.com/fabiobanyu/Gaji-3-juta-bisa-beli-rumah-prediksi) | Gaji Rp3 juta, kapan bisa beli rumah? Studi Lampung oleh Fabio Banyu Cyto: data resmi B... | Jupyter Notebook | 2026-10-30 |
+<!-- RECENT-REPOS:END -->
+
+<sub>Updated automatically every day by GitHub Actions.</sub>
+
+### 📊 GitHub activity
+
+<div align="center">
+<img src="https://streak-stats.demolab.com/?user=fabiobanyu&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
+<br><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fabiobanyu/fabiobanyu/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fabiobanyu/fabiobanyu/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/fabiobanyu/fabiobanyu/output/github-snake.svg" />
+</picture>
+</div>
+
+<details>
+<summary><b>📍 Where I'm based</b> &nbsp;<sub>(interactive map, drag & zoom)</sub></summary>
+<br>
+
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Institut Teknologi Sumatera (ITERA)", "note": "Lampung, Indonesia" },
+      "geometry": { "type": "Point", "coordinates": [105.3148, -5.3582] }
+    }
+  ]
+}
+```
+
+</details>
+
+---
+
+### 👋 Say hi
+
+<div align="center">
+
+Stopped by? Leave a note in my guestbook, it makes my day.
+
+<a href="https://github.com/fabiobanyu/fabiobanyu/issues/new?title=%F0%9F%91%8B%20Hi%20Fabio!&body=Hi%20Fabio%2C%20I%20found%20your%20profile%20via%20..."><img src="https://img.shields.io/badge/Sign_my_guestbook-✍️-2C5364?style=for-the-badge" alt="Sign guestbook" /></a>
+
+</div>
+
+---
+
+<div align="center">
+<sub>Open to <b>data science / ML internships</b>, research collaborations, and interesting side projects. Let's connect!</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=90&section=footer" width="100%" alt="" />
 </div>
