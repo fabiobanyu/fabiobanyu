@@ -195,7 +195,7 @@ mindmap
 <!-- RECENT-REPOS:START -->
 | Repository | About | Language | Last push |
 |---|---|---|---|
-| [radar-harga-pangan-lampung](https://github.com/fabiobanyu/radar-harga-pangan-lampung) | Kenaikan harga pangan periode Nataru di Lampung (PIHPS BI 2018–2026) dan uji prakiraan... | Jupyter Notebook | 2026-12-18 |
+| [radar-harga-pangan-lampung](https://github.com/fabiobanyu/radar-harga-pangan-lampung) | Kenaikan harga pangan periode Nataru di Lampung (PIHPS BI 2018-2026) dan uji prakiraan... | Jupyter Notebook | 2026-12-18 |
 | [padepokan-piksel](https://github.com/fabiobanyu/padepokan-piksel) | Game silat di depan kamera: 33 titik tubuh dari MediaPipe Pose dibaca sebagai jurus. Of... | JavaScript | 2026-12-11 |
 | [Customer-Personality-Segmentation-DBSCAN-DAMIN](https://github.com/fabiobanyu/Customer-Personality-Segmentation-DBSCAN-DAMIN) | Optimized Customer Segmentation project using DBSCAN Clustering. Features advanced prep... | Jupyter Notebook | 2026-12-11 |
 | [capstone-dl-tim-22](https://github.com/fabiobanyu/capstone-dl-tim-22) | Deep Learning capstone (Team 22, Data Science ITERA): estimating fan PWM duty from 1-se... | Python | 2026-12-07 |
