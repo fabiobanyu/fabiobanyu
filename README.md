@@ -195,7 +195,7 @@ mindmap
 <!-- RECENT-REPOS:START -->
 | Repository | About | Language | Last push |
 |---|---|---|---|
-| [Website-Portofolio-Fabio](https://github.com/fabiobanyu/Website-Portofolio-Fabio) | The official source code for my personal portfolio website. Built with Astro, CSS  and... | Astro | 2026-12-23 |
+| [Website-Portofolio-Fabio](https://github.com/fabiobanyu/Website-Portofolio-Fabio) | The official source code for my personal portfolio website. Built with Astro, CSS  and... | Astro | 2026-12-24 |
 | [stok-cerdas-ritel](https://github.com/fabiobanyu/stok-cerdas-ritel) | Saran stok harian toko dari data penjualan yang terpotong saat stok habis: pemulihan pe... | Jupyter Notebook | 2026-12-23 |
 | [radar-harga-pangan-lampung](https://github.com/fabiobanyu/radar-harga-pangan-lampung) | Kenaikan harga pangan periode Nataru di Lampung (PIHPS BI 2018-2026) dan uji prakiraan... | Jupyter Notebook | 2026-12-18 |
 | [padepokan-piksel](https://github.com/fabiobanyu/padepokan-piksel) | Game silat di depan kamera: 33 titik tubuh dari MediaPipe Pose dibaca sebagai jurus. Of... | JavaScript | 2026-12-11 |
